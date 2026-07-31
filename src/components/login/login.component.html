@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<!--[if IE 9]>	<html class="ie ie9"> <![endif]-->
+<!--[if gt IE 9]><!-->	<html> <!--<![endif]-->
+<head>
+	<style>
+	#page-content {
+    background-color: #f9f9f9;
+}
+#msgblock { margin-bottom: 20px; }
+#msgblock > div {
+    background: #151313;
+    color: #fff;
+    padding: 10px;
+    font-size: 1.2em;
+    text-align: center;
+}
+#msgblock .alert-success { background: #33c570; }
+#msgblock .alert-warning { background: #dab110; }
+#msgblock .alert-error { background: #ff6259; }	
+</style>
+<script>
+$(function () {
+	$('body').addClass('page-login-register');
+	switch(window.location.hash) {
+		case '#logout':
+			$('#msgblock').html('<div class="alert-success">You have logged out!</div>');			
+			break;
+		case '#expired':
+			$('#msgblock').html('<div class="alert-warning">Your session has expired, please login again.</div>');
+			break;
+		case '#inactive':
+			$('#msgblock').html('<div class="alert-warning">Your account is not active.</div>');
+			break;
+		case '#failed':
+			$('#msgblock').html('<div class="alert-error">Your login has failed, please try again!</div>');
+			break;
+	}
+	window.location.hash = '';
+});
+</script></head><body>
+
+	<header id="header"></header><!-- #header -->
+		<div id="page-content" role="main">
+		<div class="container">
+			<div id="content"><div class="row">
+	<div class="col-sm-6 col-sm-offset-3">
+		<div id="login-register" class="animate fadeInDown">
+			<a href="/"><img src="/assets/img/logo.png" alt="Soilsens"></a><!-- .logo -->
+			<div class="tab" data-animation="slide">
+				<ul class="tab-heading">
+					<li class="current"><h6><a href="#">Client Log in</a></h6></li>
+				</ul><!-- .tab-heading -->
+				<div class="tab-content">
+					<div class="current">
+						<div id="msgblock"></div>
+						<form action="/login/api?action=login&amp;target=user" method="POST" class="form-validate">
+							<div class="form-field">
+								<div class="row">
+									<label for="email" class="col-sm-3">Email<span class="require">*</span></label>
+									<div class="col-sm-9"><input class="form-control" type="email" id="email" name="email" required /></div>
+								</div>
+							</div><!-- .form-field -->
+							<div class="form-field">
+								<div class="row">
+									<label for="pass" class="col-sm-3">Password<span class="require">*</span></label>
+									<div class="col-sm-9"><input class="form-control" type="password" id="pass" name="pass" required /></div>
+								</div>
+							</div><!-- .form-field -->
+							<div class="form-field text-right">
+								<div class="form-group"><input type="submit" value="Login" class="btn"></div>
+							</div><!-- .form-field -->
+						</form>
+					</div>
+				</div><!-- .tab-content -->
+			</div><!-- .tab -->
+		</div><!-- #login-register -->
+	</div><!-- .col-sm-6 col-sm-offset-3 -->
+</div><!-- .row --></div><!-- #content -->
+		</div><!-- .container -->
+	</div><!-- #page-content -->
+</body>
+</html>

@@ -1,0 +1,136 @@
+<style type="text/css">
+	   .title.title-section .sticker .icon {
+    background-color: #4e9a95!important;
+}
+
+.title.title-section .sticker .icon:after {
+    border-top-color: #4e9a95!important;
+}
+</style>
+<div id="page-content" role="main">
+	<div class="container">
+		<div id="content">
+			<div class="container-out container-dark">
+				<div class="title title-section">
+					<h2>Partners</h2>
+					<span class="sticker"><i class="icon icomoon-expand"></i></span>
+				</div><!-- .title.title-section -->
+			</div><!-- .container-out -->
+
+			<div class="container-out">
+				<div class="text" align="justify">
+					<h3>Grow a Greener Future with Us</h3>
+					<h4>At SoilSens, we believe in the power of collaboration to drive meaningful change in agriculture.
+						We partner with agri-enterprises, FPOs, NGOs, CSR programs, and technology integrators to deploy
+						our reliable, scalable, and cost-effective solutions on the ground. Whether it's through
+						integrating our APIs into partner platforms or co-developing sustainable farming models, we work
+						hand-in-hand to bring precision agriculture to every corner of the field. </h4>
+				</div>
+
+				<div class="container-out">
+					<div class="text" align="justify">
+						<h3>Made in India, Made for the World..</h3>
+						<h4>At SoilSens, we're on a mission to make sustainable agriculture accessible to every farmer,
+							everywhere. We're looking for passionate distribution and marketing partners across India
+							and around the globe to help us deliver smart, science-backed solutions to the fields that
+							need them most.</h4>
+						<h4>If you share our vision of empowering farmers with innovative agri-tech, let's work
+							together. Reach out to us at <strong>info@soilsens.com</strong> to start the conversation.
+						</h4>
+					</div>
+
+					<div class="container-out">
+
+						<ng-image-slider [images]="partnerImages" [infinite]="true"
+							[imageSize]="{ width: 350, height: 200, space: 10 }" [autoSlide]="true" [animationSpeed]="2"
+							[imagePopup]="true" #nav>
+						</ng-image-slider><!-- .carousel-wrap -->
+					</div><!--.container-out -->
+
+
+					<div class="text" align="justify">
+						<h5>Are you looking for affordable sensor and IoT technologies in Agriculture? If so, we
+							would love to talk. We are looking for mutually beneficial partnerships with companies
+							that have complementary technology who would like to build services around our
+							solutions. We're also looking for FPOs, NGOs, and distributors who have connections
+							within the agricultural industry and farmers. If that's you, please fill out this short
+							form and a member of our team will contact you.</h5>
+					</div>
+
+					<div class="container-out">
+						<div class="row">
+							<div class="col-sm-5">
+								<div class="form-inner">
+									<form action="/form-handler?form=maincontact" id="contact-form" method="POST"
+										class="form-validate" novalidate="novalidate">
+										<div class="title">
+											<h2 class="h3">Register Now</h2>
+										</div>
+
+										<div class="form-field">
+											<label for="name">Name<span class="require">*</span></label>
+											<input class="form-control" type="text" maxlength="100" name="name"
+												id="name" minlength="2" required="">
+											<div data-lastpass-icon-root=""
+												style="position: relative !important; height: 0px !important; width: 0px !important; float: left !important;">
+											</div>
+										</div><!-- .form-field -->
+
+										<div class="form-field">
+											<label for="name">Company Name<span class="require">*</span></label>
+											<input class="form-control" type="text" maxlength="1000" name="company"
+												id="name" minlength="6" required="">
+										</div><!-- .form-field -->
+
+										<div class="form-field">
+											<label for="email">Email<span class="require">*</span></label>
+											<input class="form-control" type="email" name="email" id="email"
+												required="">
+										</div><!-- .form-field -->
+
+										<div class="form-field">
+											<label for="phone">Mobile / Contact Number<span
+													class="require">*</span></label>
+											<input class="form-control" type="text" maxlength="100" name="phone"
+												id="phone" minlength="6" required="">
+										</div><!-- .form-field -->
+
+										<div class="form-field">
+											<label for="phone">Comment<span class="require">*</span></label>
+											<textarea class="form-control" maxlength="5000" rows="5" name="notes"
+												id="message" required=""></textarea>
+										</div><!-- .form-field -->
+										<div class="form-field text-right">
+											<input type="submit" value="Send Message" class="btn">
+										</div><!-- .form-field -->
+
+									</form>
+								</div>
+							</div><!-- .col-sm-5 -->
+							<div class="col-sm-7">
+								<div class="text">
+									<h4>For corporate farms:</h4>
+									<h5>Are you looking for a partner to provide you with quality soil and weather
+										data using sensors at an affordable cost? Please contact the SoilSens
+										partner team for more information.</h5>
+									<h4>For FPOs/FPCs/NGOs</h4>
+									<h5>Are you an FPO/FPC or NGO working with farmers? Are you looking for
+										technologies for farmers to reduce their input costs and crop loss due to
+										disease? Please talk to us.</h5>
+									<h4>For channel partners and distributors</h4>
+									<h5>Are you looking for efficient and affordable technologies in precision
+										agriculture to add it to your solution offerings? We will be happy to
+										partner with you. Please contact our team.</h5>
+									<h4>For research collaborations</h4>
+									<h5>Are you looking for a research partner committed to real-world impact
+										through co-creating innovative, scalable technologies for sustainable
+										agriculture? Please contact us. </h5>
+								</div>
+							</div><!-- .col-sm-7 -->
+						</div><!-- .row -->
+					</div><!-- .container-out -->
+				</div>
+			</div><!-- #content -->
+		</div><!-- #content -->
+	</div><!-- .container -->
+</div><!-- #page-content -->

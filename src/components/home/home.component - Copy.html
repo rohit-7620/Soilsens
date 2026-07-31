@@ -1,0 +1,442 @@
+  <!-- Add Bootstrap 4/5 CSS link -->
+<!--   <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet"> -->
+
+  <!-- Add Font Awesome CDN for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+  <style>
+    .row {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .col-sm-4 {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .iconbox {
+      flex: 1;
+      border: 1px solid #fff; /* Default border color */
+      padding: 20px;
+      border-radius: 5px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.3s ease, background-color 0.3s ease; /* Smooth border color transition */
+      cursor: pointer; /* Mouse pointer to indicate interactivity */
+    }
+
+    .icon {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 100px;
+      color: #009678!important; /* Default icon color */
+      transition: color 0.3s ease;
+    }
+
+    .title h3, .title h5 {
+      text-align: center;
+    }
+
+    
+
+   /* Hover effect for the entire box */
+    .iconbox:hover {
+
+      border-color: #000; /* Change border color on hover */
+      /*border-color: #009678;*/ 
+    }
+
+    /* Icon color change on hover */
+    .iconbox:hover .icon i {
+      color: red; /* Change icon color to green on hover */
+    }
+
+    /* Optional: box shadow on hover */
+    .iconbox:hover {
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Adds a subtle shadow effect */
+    }
+  </style>
+
+<style>
+  /* Container for each slide */
+.slide-content {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+/* Left half (image) */
+.image-half {
+  flex: 0 0 50%;  /* This will take 50% of the width */
+  padding: 10px;
+  overflow: hidden;
+}
+
+/* Image styling */
+.image-half img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;  /* Ensures the image covers the area */
+}
+
+/* Right half (content) */
+.content-half {
+  flex: 0 0 50%;  /* This will take the remaining 50% */
+  padding: 10px;
+  background-color: rgba(0, 0, 0, 0.5);  /* Semi-transparent background */
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Content styling */
+.content-half h3 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.content-half p {
+  font-size: 16px;
+}
+
+</style>
+
+<div id="page-content" role="main">
+  <!-- <div class="page-slider-wrap created" style="overflow: visible"> -->
+ <!--  <ngb-carousel #carousel [interval]="3000" [pauseOnHover]="pauseOnHover" [pauseOnFocus]="pauseOnFocus"
+    (slide)="onSlide($event)">
+    <ng-template ngbSlide *ngFor="let img of imageUrls; index as i">
+      <div class="wrapper">
+        <img [src]="img" />
+      </div>
+    </ng-template>
+  </ngb-carousel> -->
+ <video style="width: 100%" controls autoplay loop muted>
+  <source src="assets/video/Soilsens - 5th Aug 2025 - Final.mp4" type="video/mp4">
+  <source src="movie.webm" type="video/webm">
+  <source src="movie.ogv" type="video/ogg">
+  Your browser does not support the video tag.
+</video>
+
+  <!-- .page-slider-wrap -->
+  <div class="container">
+    <div id="content">
+      <div class="container-out text-center" style="background-color: #f9f9f9">
+        <div>
+          <h4>
+            SoilSens® empowers agribusinesses, NGOs, and FPOs with real-time insights on soil health, crop growth,
+            weather conditions, moisture levels, and satellite data. Our comprehensive ecosystem delivers actionable
+            intelligence, enabling farmers to boost productivity, optimize resources, and implement data-driven
+            precision agriculture at scale.
+          </h4>
+        </div>
+      </div>
+
+      <!-- <div class="container-out container-image" style="background-image: url(/assets/img/1.jpg)"> -->
+      <div class="container-out container-image" style="background-color:#000;">
+        <div class="title title-section">
+          <h2>Our Salient Features</h2>
+          <span class="sticker"><i class="icon icomoon-quill"></i></span>
+        </div>
+        <!-- .title.title-section -->
+
+        <div class="row">
+          <div class="col-sm-4">
+            <div class="iconbox iconbox-style4">
+              <div class="iconbox-heading">
+                <div class="icon">
+                  <i class="fa fa-globe" style="font-size: 100px; color: #fff"></i>
+                </div>
+                <div class="title">
+                  <h3>Universal</h3>
+                  <br />
+                  <h5>Can be used across all crops and all soils</h5>
+                </div>
+              </div>
+              <!-- .iconbox-heading -->
+            </div>
+            <!-- .iconbox iconbox-style4 -->
+          </div>
+          <!-- .col-sm-4 -->
+
+          <div class="col-sm-4">
+            <div class="iconbox iconbox-style4">
+              <div class="iconbox-heading">
+                <div class="icon">
+                  <i class="fa fa-gears" style="font-size: 80px; color: #fff"></i>
+                </div>
+                <div class="title">
+                  <h3>Customizable</h3>
+                  <br />
+                  <h5>
+                    Customized as per the clients interests and requirements
+                  </h5>
+                </div>
+              </div>
+              <!-- .iconbox-heading -->
+            </div>
+            <!-- .iconbox iconbox-style4 -->
+          </div>
+          <!-- .col-sm-4 -->
+
+          <div class="col-sm-4">
+            <div class="iconbox iconbox-style4">
+              <div class="iconbox-heading">
+                <div class="icon">
+                  <img src="/assets/img/india-white.png" alt="Image" />
+                </div>
+                <div class="title">
+                  <h3>Made in India</h3>
+                  <br />
+                  <h5>
+                    Indigenously developed at IIT Bombay, first company in India
+                    to build sensors for precision agriculture
+                  </h5>
+                </div>
+              </div>
+              <!-- .iconbox-heading -->
+            </div>
+            <!-- .iconbox iconbox-style4 -->
+          </div>
+          <!-- .col-sm-4 -->
+        </div>
+        <!-- .row -->
+
+        <div class="push"></div>
+
+        <div class="row">
+          <div class="col-sm-4">
+            <div class="iconbox iconbox-style4">
+              <div class="iconbox-heading">
+                <div class="icon">
+                  <i class="fa fa-puzzle-piece" style="font-size: 80px; color: #fff"></i>
+                </div>
+                <div class="title">
+                  <h3>Modular</h3>
+                  <br />
+                  <h5>Ease of Maintenance</h5>
+                </div>
+              </div>
+              <!-- .iconbox-heading -->
+            </div>
+            <!-- .iconbox iconbox-style4 -->
+          </div>
+          <!-- .col-sm-4 -->
+
+          <div class="col-sm-4">
+            <div class="iconbox iconbox-style4">
+              <div class="iconbox-heading">
+                <div class="icon">
+                  <img src="/assets/img/sao-white.png" style="color: #fff" alt="Image" />
+                </div>
+                <div class="title">
+                  <h3>State-of-the-art technology</h3>
+                  <br />
+                  <h5>
+                    Innovative patented technology, lab-on-a-farm solutions for
+                    precision agriculture
+                  </h5>
+                </div>
+              </div>
+              <!-- .iconbox-heading -->
+            </div>
+            <!-- .iconbox iconbox-style4 -->
+          </div>
+          <!-- .col-sm-4 -->
+
+          <div class="col-sm-4">
+            <div class="iconbox iconbox-style4">
+              <div class="iconbox-heading">
+                <div class="icon">
+                  <i class="fa fa-inr" style="font-size: 100px; color: #fff"></i>
+                </div>
+                <div class="title">
+                  <h3>Affordable and Durable</h3>
+                  <br />
+                  <h5>Good quality products at lower prices</h5>
+                </div>
+              </div>
+              <!-- .iconbox-heading -->
+            </div>
+            <!-- .iconbox iconbox-style4 -->
+          </div>
+          <!-- .col-sm-4 -->
+        </div>
+        <!-- .row -->
+
+        <div class="title title-section">
+          <!-- <h2>Our Products</h2> -->
+          <h2>Who we are</h2>
+          <span class="sticker"><i class="icon icomoon-quill"></i></span>
+        </div>
+        <!-- .title.title-section -->
+        <div style="width: 1100px">
+          <ng-image-slider
+            [images]="productImages"
+            [infinite]="true"
+            [imageSize]="{ width: 350, height: 200, space: 10 }"
+            [autoSlide]="true"
+            [animationSpeed]="2"
+            [imagePopup]="true"
+            #nav
+          >
+          </ng-image-slider>
+        </div>
+ 
+
+<!-- <div style="width: 1100px">
+  <ng-image-slider
+    [images]="productImages"
+    [infinite]="true"
+    [imageSize]="{ width: 350, height: 200, space: 10 }"
+    [autoSlide]="true"
+    [animationSpeed]="2"
+    [imagePopup]="true"
+    #nav
+  >
+    <ng-template ngFor let-image [ngForOf]="productImages">
+      <div class="slide-content">
+        <div class="image-half">
+          <img [src]="image.src" alt="Image" />
+        </div>
+        <div class="content-half">
+          <h3>{{ image.title }}</h3>
+          <p>{{ image.content }}</p>
+        </div>
+      </div>
+    </ng-template>
+  </ng-image-slider>
+</div>
+ -->
+
+
+        <!--.container-out -->
+
+        <div class="title title-section">
+          <h2>What people say about us?</h2>
+          <span class="sticker">
+            <i class="icon fa fa-thumbs-o-up"></i>
+          </span>
+        </div>
+        <!-- .title.title-section -->
+
+        <ngb-carousel #carousel [interval]="3000" [pauseOnHover]="pauseOnHover" [pauseOnFocus]="pauseOnFocus"
+          (slide)="onSlide($event)">
+          <ng-template ngbSlide *ngFor="let val of testimonial; index as i">
+            <div class="wrapper">
+              <div class="testimonial-content">
+                <div class="text">
+                  <h3>
+                    {{ val.content }}
+                  </h3>
+                </div>
+              </div>
+              <!-- .testimonial-content  -->
+
+              <div class="testimonial-name">
+                <div class="title">
+                  <h4>{{ val.name }}</h4>
+                  <p class="position">{{ val.subtitle }}</p>
+                </div>
+              </div>
+            </div>
+          </ng-template>
+        </ngb-carousel>
+
+        <!-- .slideInLeft -->
+
+        <div class="container-out">
+          <div class="title title-section">
+            <h2>Our Clients</h2>
+            <span class="sticker">
+              <i class="icon icomoon-earth"></i>
+            </span>
+          </div>
+          <!-- .title.title-section -->
+
+          <div style="width: 1100px">
+            <ng-image-slider [images]="clientImages" [infinite]="true"
+              [imageSize]="{ width: 350, height: 200, space: 10 }" [autoSlide]="true" [animationSpeed]="1"
+              [imagePopup]="true">
+            </ng-image-slider>
+          </div>
+
+          <!--.slideInRight-->
+        </div>
+        <!--.container-out -->
+
+        <div class="container-out">
+          <div class="title title-section">
+            <h2>Our Collaborators</h2>
+            <span class="sticker">
+              <i class="icon icomoon-earth"></i>
+            </span>
+          </div>
+          <!-- .title.title-section -->
+
+          <div style="width: 1100px">
+            <ng-image-slider [images]="collaborationImages" [infinite]="true"
+              [imageSize]="{ width: 350, height: 200, space: 10 }" [autoSlide]="true" [animationSpeed]="1"
+              [imagePopup]="true" #nav>
+            </ng-image-slider>
+          </div>
+
+          <!--.slideInRight-->
+        </div>
+        <!--.container-out -->
+
+        <div class="container-out">
+          <div class="title title-section">
+            <h2>Incubation and Funding support</h2>
+            <span class="sticker">
+              <i class="icon icomoon-earth"></i>
+            </span>
+          </div>
+          <!-- .title.title-section -->
+          <div style="width: 1100px">
+            <ng-image-slider [images]="incubationFundingSupportImages" [infinite]="true"
+              [imageSize]="{ width: 350, height: 200, space: 10 }" [autoSlide]="true" [animationSpeed]="1"
+              [imagePopup]="true" #nav>
+            </ng-image-slider>
+          </div>
+
+          <!--.slideInRight-->
+        </div>
+        <br />
+        <!-- .bounceIn -->
+      </div>
+      <!-- .container-out container-image -->
+    </div>
+    <!-- #content -->
+    <!-- </div> -->
+    <!-- .container -->
+    <!-- <a class="btn btn-icon-top" id="toTop" href="#"></a> -->
+    <!-- jQuery Helper library -->
+    <!-- <script type="text/javascript" src="/assets/js/jquery-ui-1.10.4.custom.min.js"></script>
+  <script type="text/javascript" src="/assets/js/retina.min.js"></script>
+  <script type="text/javascript" src="/assets/js/jquery.fancybox.pack.js"></script>
+  <script type="text/javascript" src="/assets/js/library/bootstrap/bootstrap.min.js"></script> -->
+    <!-- <script type="text/javascript" src="/assets/js/library/validate/jquery.validate.min.js"></script> -->
+    <!-- <script type="text/javascript" src="/assets/js/library/carouFredSel/jquery.carouFredSel-6.2.1-packed.js"></script> -->
+    <!-- <script type="text/javascript" src="/assets/js/library/mediaelementjs/mediaelement-and-player.min.js"></script> -->
+    <!-- <script type="text/javascript" src="/assets/js/library/slider-revolution/js/jquery.themepunch.tools.min.js"></script> -->
+    <!-- <script type="text/javascript" src="/assets/js/library/slider-revolution/js/jquery.themepunch.revolution.min.js"></script> -->
+    <!-- <script type="text/javascript" src="/assets/js/slider.min.js"></script>
+  <script type="text/javascript" src="/assets/js/theme.min.js"></script>
+  <script src="/assets/js/main.js"></script>
+  <script src="/assets/js/hindi.js"></script> -->
+  </div>
+</div>
+
+<!-- Offer Image Popup Modal -->
+<div class="offer-popup-overlay" *ngIf="showOfferPopup" (click)="closeOfferPopup()">
+  <div class="offer-popup-content" (click)="$event.stopPropagation()">
+    <button class="offer-popup-close" (click)="closeOfferPopup()">&times;</button>
+    <img src="/assets/images/support/offer_image.jpeg" alt="Limited Time Offer" class="offer-popup-image">
+  </div>
+</div>

@@ -1,0 +1,120 @@
+/* Simple Video Gallery Styles */
+.video-gallery {
+  margin: 20px 0;
+}
+
+/* Horizontal scrollbar styling */
+.video-scroll-container {
+  /* Firefox */
+  scrollbar-width: auto;
+  scrollbar-color: #007bff #e0e0e0;
+}
+
+/* WebKit browsers (Chrome, Safari) */
+.video-scroll-container::-webkit-scrollbar {
+  height: 12px; /* Make scrollbar thicker/more visible */
+}
+
+.video-scroll-container::-webkit-scrollbar-track {
+  background: #e0e0e0;
+  border-radius: 6px;
+}
+
+.video-scroll-container::-webkit-scrollbar-thumb {
+  background: #007bff;
+  border-radius: 6px;
+  border: 2px solid #e0e0e0; /* Add border for better visibility */
+}
+
+.video-scroll-container::-webkit-scrollbar-thumb:hover {
+  background: #0056b3;
+}
+
+.video-scroll-container::-webkit-scrollbar-corner {
+  background: #e0e0e0;
+}
+
+/* Video thumbnail styling */
+.video-thumbnail {
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.video-thumbnail:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.video-thumbnail::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.video-thumbnail:hover::before {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+/* Play button styling */
+.play-button {
+  transition: all 0.3s ease;
+  transform: scale(1);
+}
+
+.video-thumbnail:hover .play-button {
+  transform: scale(1.1);
+  box-shadow: 0 6px 16px rgba(255, 0, 0, 0.4) !important;
+}
+
+/* Close button styling */
+.close-button {
+  transition: all 0.2s ease;
+}
+
+.close-button:hover {
+  background: rgba(255, 0, 0, 0.8) !important;
+  transform: scale(1.1);
+}
+
+/* Smooth hover effects for video articles */
+.post.post-latest.post-type-video {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  border-radius: 8px;
+}
+
+.post.post-latest.post-type-video:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Styling for navigation buttons */
+.custom-video-carousel .btn {
+  transition: all 0.2s ease-in-out;
+  border: none;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.custom-video-carousel .btn:hover:not(:disabled) {
+  transform: scale(1.1);
+  box-shadow: 0 4px 8px rgba(0, 123, 255, 0.3);
+}
+
+.custom-video-carousel .btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Page indicator styling */
+.custom-video-carousel .page-indicator {
+  transition: all 0.2s ease-in-out;
+}
+
+.custom-video-carousel .page-indicator:hover {
+  transform: scale(1.2);
+}

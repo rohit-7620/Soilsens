@@ -1,0 +1,187 @@
+<style type="text/css">
+  app-request-demo {
+    display: block;
+    position: relative;
+    z-index: 1;
+  }
+  .title.title-section .sticker .icon {
+    background-color: #4e9a95 !important;
+  }
+  .title.title-section .sticker .icon:after {
+    border-top-color: #4e9a95 !important;
+  }
+  app-request-demo .form-inner .form-control,
+  app-request-demo .form-inner textarea.form-control {
+    background-color: #fff !important;
+    border: 1px solid #ced4da !important;
+    color: #495057;
+    padding: 10px 12px;
+    border-radius: 4px;
+    width: 100%;
+    font-size: 14px;
+    line-height: 1.5;
+    pointer-events: auto;
+    cursor: text;
+    opacity: 1;
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+  }
+  app-request-demo .form-inner .form-control:focus {
+    border-color: #00B74C !important;
+    box-shadow: 0 0 0 2px rgba(0, 183, 76, 0.25) !important;
+    outline: none;
+  }
+  app-request-demo .form-inner .form-control.ng-invalid.ng-touched {
+    border-color: #dc3545 !important;
+  }
+  app-request-demo .form-inner .form-control.ng-invalid.ng-touched:focus {
+    box-shadow: 0 0 0 2px rgba(220, 53, 69, 0.25) !important;
+  }
+  app-request-demo .form-inner .form-control.ng-valid.ng-touched {
+    border-color: #28a745 !important;
+  }
+  app-request-demo .form-inner .form-control.ng-valid.ng-touched:focus {
+    box-shadow: 0 0 0 2px rgba(40, 167, 69, 0.25) !important;
+  }
+  app-request-demo .form-inner {
+    position: relative;
+    z-index: 2;
+  }
+  app-request-demo .form-inner form {
+    position: relative;
+    z-index: 3;
+  }
+  app-request-demo .error-msg {
+    color: #dc3545;
+    font-size: 0.85em;
+    margin-top: 4px;
+  }
+  app-request-demo .success-msg {
+    color: #28a745;
+    font-size: 1em;
+    padding: 12px;
+    background: #d4edda;
+    border: 1px solid #c3e6cb;
+    border-radius: 4px;
+    margin-bottom: 16px;
+  }
+  app-request-demo .api-error-msg {
+    color: #dc3545;
+    font-size: 1em;
+    padding: 12px;
+    background: #f8d7da;
+    border: 1px solid #f5c6cb;
+    border-radius: 4px;
+    margin-bottom: 16px;
+  }
+</style>
+
+<div id="page-content" role="main">
+  <div class="container">
+    <div id="content">
+      <div class="container-out container-dark">
+        <div class="title title-section">
+          <h2>Request a Demo</h2>
+          <span class="sticker"><i class="icon icomoon-home3"></i></span>
+        </div>
+      </div>
+
+      <div class="container-out text-center">
+        <div class="row">
+          <div class="col-sm-7">
+            <div class="form-inner">
+
+              <div *ngIf="submitSuccess" class="success-msg">
+                Thank you! Your demo request has been submitted successfully. We'll get back to you soon.
+              </div>
+
+              <div *ngIf="submitError" class="api-error-msg">
+                {{ submitError }}
+              </div>
+
+              <form [formGroup]="demoForm" (ngSubmit)="onSubmit()" novalidate>
+                <div class="title"><h2 class="h3">Send message</h2></div>
+                <div class="row">
+                  <div class="col-sm-6">
+                    <div class="form-field">
+                      <label for="name">Name <span class="require">(required)</span></label>
+                      <input class="form-control" type="text" id="name"
+                             formControlName="name" />
+                      <div *ngIf="f['name'].touched && f['name'].invalid" class="error-msg">
+                        <span *ngIf="f['name'].errors?.['required']">Name is required.</span>
+                        <span *ngIf="f['name'].errors?.['minlength']">Name must be at least 2 characters.</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-sm-6">
+                    <div class="form-field">
+                      <label for="email">Email <span class="require">(required)</span></label>
+                      <input class="form-control" type="email" id="email"
+                             formControlName="email" />
+                      <div *ngIf="f['email'].touched && f['email'].invalid" class="error-msg">
+                        <span *ngIf="f['email'].errors?.['required']">Email is required.</span>
+                        <span *ngIf="f['email'].errors?.['email']">Please enter a valid email address.</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-field">
+                  <label for="role">Role <span class="require">(required)</span></label>
+                  <input class="form-control" type="text" id="role"
+                         formControlName="role" />
+                  <div *ngIf="f['role'].touched && f['role'].invalid" class="error-msg">
+                    <span *ngIf="f['role'].errors?.['required']">Role is required.</span>
+                  </div>
+                </div>
+
+                <div class="form-field">
+                  <label for="company">Company <span class="require">(required)</span></label>
+                  <input class="form-control" type="text" id="company"
+                         formControlName="company" />
+                  <div *ngIf="f['company'].touched && f['company'].invalid" class="error-msg">
+                    <span *ngIf="f['company'].errors?.['required']">Company is required.</span>
+                  </div>
+                </div>
+
+                <div class="form-field">
+                  <label for="cropType">Crop Type <span class="require">(required)</span></label>
+                  <input class="form-control" type="text" id="cropType"
+                         formControlName="cropType" />
+                  <div *ngIf="f['cropType'].touched && f['cropType'].invalid" class="error-msg">
+                    <span *ngIf="f['cropType'].errors?.['required']">Crop type is required.</span>
+                  </div>
+                </div>
+
+                <div class="form-field">
+                  <label for="phone">Mobile / Contact Number <span class="require">(required)</span></label>
+                  <input class="form-control" type="tel" id="phone"
+                         formControlName="phone" />
+                  <div *ngIf="f['phone'].touched && f['phone'].invalid" class="error-msg">
+                    <span *ngIf="f['phone'].errors?.['required']">Phone number is required.</span>
+                    <span *ngIf="f['phone'].errors?.['minlength']">Phone number must be at least 6 digits.</span>
+                    <span *ngIf="f['phone'].errors?.['pattern']">Please enter a valid phone number.</span>
+                  </div>
+                </div>
+
+                <div class="form-field">
+                  <label for="message">Message <span class="require">(required)</span></label>
+                  <textarea class="form-control" rows="5" id="message"
+                            formControlName="notes"></textarea>
+                  <div *ngIf="f['notes'].touched && f['notes'].invalid" class="error-msg">
+                    <span *ngIf="f['notes'].errors?.['required']">Message is required.</span>
+                  </div>
+                </div>
+
+                <div class="form-field text-right">
+                  <button type="submit" class="btn" [disabled]="submitting">
+                    {{ submitting ? 'Sending...' : 'Send Message' }}
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

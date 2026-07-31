@@ -1,0 +1,115 @@
+<link rel="stylesheet" href="/assets/css/fontawesome/fontawesome-free-6.4.0-web/css/all.css">
+<link rel="stylesheet" href="/assets/css/fonts/icomoon/style.css">
+<link rel="stylesheet"  href="//fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800">
+<link rel="stylesheet" href="/styles.css">
+
+
+<link rel="stylesheet" href="/assets/css/library/bootstrap/bootstrap.min.css" />
+<link rel="stylesheet" href="/assets/css/fonts/icomoon/style.css">
+<link rel="stylesheet" href="/assets/css/theme.min.css">
+<link rel="stylesheet" href="/assets/css/theme-elements.min.css">
+
+<link rel="stylesheet" href="/assets/css/color/green.css">
+<link rel="stylesheet" href="/assets/js/library/slider-revolution/css/settings.css">
+<link rel="stylesheet" href="/assets/css/library/animate/animate.min.css">
+<link rel="stylesheet" href="/assets/css/style.css">
+
+<script type="text/javascript" src="/assets/js/library/jquery/jquery-1.11.0.min.js"></script>
+
+
+
+<link rel="stylesheet" href="/assets/css/fonts/awesome/css/font-awesome.css">
+
+
+<style type="text/css">
+	@media (min-width: 992px) {
+    #main-menu > li.active > a, #main-menu > li:hover > a {
+        color: #4e9a95!important;
+    }
+}
+</style>
+
+<header id="header" ><div class="navbar">
+	<div class="container">
+		<!-- <aside id="main-search">
+			<form action="#" method="GET">
+				<a href="#" class="close"><i class="icomoon-close"></i></a>
+				<div class="form-field">
+					<div class="placeholder">
+						<label for="query">search on site...</label>
+						<input class="form-control" type="text" name="query" id="query">
+					</div>
+				</div>
+			</form>
+		</aside> -->
+		<div class="navbar-inner" style="margin-top: 25px;min-height: 46px;">
+			<!-- <a href="/" class="logo" style="height: 55px; width: 140px; margin-left:6%;;"><img src="/assets/img/logo (1).png" alt="Soilsens"></a> --><!-- .logo -->
+			<a href="/" class="logo" style="height: 55px; width: 140px; margin-left:6%;;"><img src="/assets/img/logo/SoilSens_logo_new.jpg" alt="Soilsens"></a><!-- .logo -->
+			<ul id="mobile-menu">
+				<li>
+					<button class="navbar-toggle" type="button" (click)="toggleMenu()">
+						<i class="fa fa-reorder"></i>
+					</button>
+				</li>
+			</ul>
+			<ul id="main-menu" class="collapse navbar-collapse nav slide" [class.in]="isMenuOpen" style="margin-right: 4%;">
+				<li style="padding-bottom: 30px;"><a href="/">Home<span data-translate="letstarthere">Let's Start here</span></a></li>
+
+				<li style="padding-bottom: 30px;" [class.open]="openSubmenu === 'solutions'"><a href="#" (click)="toggleSubmenu($event, 'solutions')">Solutions<i class="carret"></i><span data-translate="solutions">Solutions</span></a>
+					<ul class="dropdown">
+						<li><a href="/solutions/farmers">Solution for Farmers</a></li>
+						<li><a href="/solutions/corporates">Solution for Corporates</a></li>
+					</ul>
+				</li>
+				<li style="padding-bottom: 30px;" [class.open]="openSubmenu === 'products'"><a href="#" (click)="toggleSubmenu($event, 'products')">Products<i class="carret"></i><span data-translate="productdetails">Produucts</span></a>
+					<ul class="dropdown">
+						<li><a href="/products/nutrisens">SoilSens<sup>R</sup> NutriSenX</a></li>
+						<li><a href="/products/soilsens-station">SoilSens<sup>R</sup> TerraStation</a></li>
+						<li><a href="/products/go-sensors">SoilSens<sup>R</sup> TerraPort<sup>TM</sup></a></li>
+						<li><a href="/products/sm-sensors">SoilSens<sup>R</sup> Soil Moisture-Sensor</a></li>
+						<li><a href="/products/weather-station">SoilSens<sup>R</sup> Weather Station</a></li>
+						<!-- <li><a href="/products/sd-sensors">SoilSens<sup>R</sup> SD</a></li> -->
+						<li><a href="/products/farmer-app">SoilSens<sup>R</sup> FarmerApp</a></li>
+						<li><a href="/products/supervisor-app">SoilSens<sup>R</sup> AgriWise<sup>TM</sup> App</a></li>
+						<li><a href="/products/future-products">Future Products</a></li>
+					</ul>
+				</li>
+				<li style="padding-bottom: 30px;"><a href="/success">Success<span data-translate="aboutsuccess">About Success</span></a></li>
+				<li style="padding-bottom: 30px;"><a href="/partners">Partners<span data-translate="aboutpartners">About Partners</span></a></li>
+				<li style="padding-bottom: 30px;" [class.open]="openSubmenu === 'company'"><a href="#" (click)="toggleSubmenu($event, 'company')">Company<i class="carret"></i><span data-translate="aboutcompany">About Company</span></a>
+					<ul class="dropdown">
+						<li><a href="/company/about-us">About us</a></li>
+						<li><a href="/company/our-team">Our Team</a></li>
+						<li><a href="/company/research-development">Research and Development</a></li>
+						<li><a href="/company/gallery">Gallery</a></li>
+						<li><a href="/company/media">Media</a></li>
+						<li><a href="/company/patent">Patent</a></li>
+						<li><a href="/company/career">Career</a></li>
+						<li><a href="/assets/Soilsens_Brochure.pdf" target="_blank">Download Brochure</a></li>
+						<li><a href="/company/contact">Contact</a></li>
+					</ul>
+				</li>
+				<li style="padding-bottom: 30px;"><a href="/faq">FAQ<span data-translate="faq">faq</span></a></li>
+				<li style="padding-bottom: 30px;"><a href="https://prodadmin.soilsens.com/" target="_blank">Log In<span data-translate="youraccount">Your account</span></a></li>
+				<li style="padding-bottom: 30px;"><a href="/request-demo">Request a Demo</a></li>
+				<!-- <li class="search-nav" style="padding-bottom: 30px;">
+					<a href="#" class="btn-search hide"><i class="fa fa-search"></i></a>
+				</li> -->
+			</ul><!-- #main-menu -->
+		</div><!-- .navbar-inner -->
+	</div><!-- .container -->
+</div><!-- .navbar --></header>
+<!-- jQuery Helper library -->
+<script type="text/javascript" src="/assets/js/library/jquery/jquery-ui-1.10.4.custom.min.js"></script>
+<script type="text/javascript" src="/assets/js/library/retina/retina.min.js"></script>
+<script type="text/javascript" src="/assets/js/library/fancybox/jquery.fancybox.pack.js?v=2.1.5"></script>
+<script type="text/javascript" src="/assets/js/library/bootstrap/bootstrap.min.js"></script>
+<script type="text/javascript" src="/assets/js/library/validate/jquery.validate.min.js"></script>
+<script type="text/javascript" src="/assets/js/library/carouFredSel/jquery.carouFredSel-6.2.1-packed.js"></script>
+<script type="text/javascript" src="/assets/js/library/mediaelementsjs/mediaelement-and-player.min.js"></script>
+<script type="text/javascript" src="/assets/js/library/slider-revolution/js/jquery.themepunch.tools.min.js"></script>
+<script type="text/javascript" src="/assets/js/library/slider-revolution/js/jquery.themepunch.revolution.min.js"></script>
+<script type="text/javascript" src="/assets/js/slider.min.js"></script>
+<script type="text/javascript" src="/assets/js/theme.min.js"></script>
+<script src="/main.js"></script>
+<script src="/assets/js/hindi.js"></script>

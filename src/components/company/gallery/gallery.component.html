@@ -1,0 +1,115 @@
+<div id="page-content" role="main">
+  <div class="container">
+    <div id="content">
+      
+      <!-- Section Dark Banner Header -->
+      <div class="container-out container-dark">
+        <div class="title title-section">
+          <h2>SoilSens Gallery</h2>
+          <span class="sticker"><i class="icon icomoon-images"></i></span>
+        </div><!-- .title.title-section -->
+      </div><!-- .container-out -->
+
+      <!-- Filter Bar Section -->
+      <div class="gallery-filter-wrapper">
+        <div class="filter-pills-bar">
+          <button *ngFor="let f of filters" 
+                  type="button" 
+                  class="filter-pill"
+                  [class.active]="selectedCategory === f.id" 
+                  (click)="filterImages(f.id)">
+            <span class="pill-label">{{ f.label }}</span>
+            <span class="badge-count">{{ getCategoryCount(f.id) }}</span>
+          </button>
+        </div>
+
+        <div class="filter-status-info">
+          <span>Showing photos for: <strong>{{ currentCategoryLabel }}</strong> ({{ filteredImages.length }} items)</span>
+        </div>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div *ngIf="filteredImages.length > 0; else emptyState" class="gallery-grid">
+        <div *ngFor="let image of filteredImages; let i = index; trackBy: trackBySrc" 
+             class="gallery-card" 
+             (click)="openLightbox(i)"
+             tabindex="0"
+             role="button"
+             [attr.aria-label]="image.alt">
+          
+          <!-- Image Container with Hover Overlay -->
+          <div class="card-image-box">
+            <img [src]="image.src" 
+                 [alt]="image.alt" 
+                 loading="lazy" 
+                 class="gallery-img">
+            
+            <!-- Hover Zoom Overlay -->
+            <div class="card-hover-overlay">
+              <div class="zoom-circle">
+                <i class="fa fa-search-plus"></i>
+              </div>
+              <span class="overlay-text">Click to View</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Clean Empty State Template -->
+      <ng-template #emptyState>
+        <div class="empty-state-card">
+          <div class="empty-icon-circle">
+            <i class="fa fa-folder-open"></i>
+          </div>
+          <h3 class="empty-title">No Photos Available</h3>
+          <p class="empty-desc">There are currently no photos listed in the <strong>{{ currentCategoryLabel }}</strong> category.</p>
+          <button type="button" class="reset-filter-btn" (click)="filterImages('*')">
+            <i class="fa fa-refresh"></i> Show All Photos
+          </button>
+        </div>
+      </ng-template>
+
+      <!-- Lightbox Modal Backdrop -->
+      <div *ngIf="isLightboxOpen" 
+           class="lightbox-backdrop" 
+           [class.show]="isLightboxOpen" 
+           (click)="closeLightbox()">
+        
+        <div class="lightbox-content-box" (click)="$event.stopPropagation()">
+          
+          <!-- Lightbox Top Navigation Bar -->
+          <div class="lightbox-header">
+            <div class="lightbox-title-area">
+              <span class="lightbox-counter">Photo {{ currentLightboxIndex + 1 }} of {{ filteredImages.length }}</span>
+            </div>
+            <button type="button" class="lightbox-close-btn" (click)="closeLightbox()" aria-label="Close Lightbox">
+              &times;
+            </button>
+          </div>
+
+          <!-- Lightbox Center Body Display -->
+          <div class="lightbox-body">
+            <button type="button" class="lightbox-nav-btn prev-btn" (click)="prevImage($event)" aria-label="Previous Image">
+              <i class="fa fa-chevron-left"></i>
+            </button>
+
+            <div class="lightbox-img-wrapper">
+              <img [src]="filteredImages[currentLightboxIndex].src" 
+                   [alt]="filteredImages[currentLightboxIndex].alt"
+                   class="lightbox-main-img" 
+                   [class.zoomed]="isZoomed"
+                   (click)="toggleZoom($event)"
+                   title="Click to toggle zoom">
+            </div>
+
+            <button type="button" class="lightbox-nav-btn next-btn" (click)="nextImage($event)" aria-label="Next Image">
+              <i class="fa fa-chevron-right"></i>
+            </button>
+          </div>
+
+        </div>
+      </div>
+
+    </div><!-- #content -->
+  </div><!-- .container -->
+</div><!-- #page-content -->

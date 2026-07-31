@@ -1,0 +1,11 @@
+.bottom-right {
+    position: absolute;
+    bottom: 8px;
+    right: 16px;
+    color: white;
+    font-weight: 600;
+    background-color: #ef8218;
+    padding: 10px;
+    border-style: solid;
+    border-color: #fff;
+}

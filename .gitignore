@@ -1,0 +1,8 @@
+node_modules
+dist
+.angular
+.git
+.idea
+.DS_Store
+src/assets/video/Soilsens - 5th Aug 2025 - Final.mp4
+dist.zip

@@ -1,0 +1,80 @@
+.patent-container {
+  padding: 40px 0;
+}
+
+.patent-section {
+  margin-bottom: 50px;
+}
+
+.patent-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 30px;
+  text-align: center;
+  height: 100%;
+  transition: all 0.3s ease;
+  background: #fff;
+}
+
+.patent-card:hover {
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transform: translateY(-5px);
+}
+
+.patent-image {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.patent-flag {
+  font-size: 24px;
+  margin-right: 10px;
+}
+
+.patent-title {
+  color: #4e9a95;
+  font-size: 24px;
+  font-weight: bold;
+  margin: 20px 0 15px 0;
+}
+
+.patent-subtitle {
+  color: #666;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.patent-description {
+  color: #555;
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.patent-office {
+  color: #777;
+  font-style: italic;
+  font-size: 14px;
+}
+
+.title.title-section .sticker .icon {
+  background-color: #4e9a95!important;
+}
+
+.title.title-section .sticker .icon:after {
+  border-top-color: #4e9a95!important;
+}
+
+.row.equal-height {
+  display: flex;
+  align-items: stretch;
+}
+
+.row.equal-height .col-md-6 {
+  display: flex;
+}

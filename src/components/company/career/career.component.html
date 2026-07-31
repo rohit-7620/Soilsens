@@ -1,0 +1,385 @@
+<style type="text/css">
+  .title.title-section .sticker .icon {
+    background-color: #4e9a95!important;
+  }
+
+  .title.title-section .sticker .icon:after {
+    border-top-color: #4e9a95!important;
+  }
+
+  .career-highlight {
+    background: linear-gradient(135deg, #4e9a95 0%, #5ba8a3 100%);
+    color: white;
+    padding: 40px 30px;
+    border-radius: 15px;
+    margin: 30px 0;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 10px 25px rgba(78, 154, 149, 0.2);
+  }
+
+  .career-highlight:before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg, #4e9a95, #5ba8a3, #4e9a95);
+    border-radius: 17px;
+    z-index: -1;
+  }
+
+  .highlight-stats {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    flex-wrap: wrap;
+  }
+
+  .stat-item {
+    text-align: center;
+    padding: 10px;
+  }
+
+  .stat-number {
+    font-size: 2.5rem;
+    font-weight: bold;
+    display: block;
+    color: #fff;
+  }
+
+  .stat-label {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    margin-top: 5px;
+  }
+
+  .openings-card {
+    background: #ffffff;
+    border: 2px solid #e8f4f3;
+    border-radius: 15px;
+    padding: 50px 30px;
+    text-align: center;
+    margin: 30px 0;
+    position: relative;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+  }
+
+  .openings-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(78, 154, 149, 0.1);
+  }
+
+  .email-cta {
+    background: #4e9a95;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin: 20px 0;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(78, 154, 149, 0.3);
+  }
+
+  .email-cta:hover {
+    background: #3d7a76;
+    transform: translateY(-2px);
+    box-shadow: 0 7px 20px rgba(78, 154, 149, 0.4);
+    color: white;
+    text-decoration: none;
+  }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+  }
+
+  .contact-item {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid #e8f4f3;
+    transition: all 0.3s ease;
+  }
+
+  .contact-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  }
+
+  .contact-icon {
+    font-size: 2.5rem;
+    color: #4e9a95;
+    margin-bottom: 15px;
+  }
+
+  @media (max-width: 768px) {
+    .highlight-stats {
+      flex-direction: column;
+      gap: 15px;
+    }
+    
+    .stat-number {
+      font-size: 2rem;
+    }
+  }
+</style>
+
+<div id="page-content" role="main">
+  <div class="container">
+    <div id="content">
+      <div class="container-out container-dark">
+        <div class="title title-section">
+          <h2>Careers</h2>
+          <span class="sticker"><i class="icon fa fa-briefcase"></i></span>
+        </div><!-- .title.title-section -->
+      </div><!-- .container-out -->
+
+      <div>
+        <!-- Career Highlight Section -->
+        <div class="row">
+          <div class="col-md-12">
+            <div class="career-highlight">
+              <h2 style="margin-bottom: 20px; font-size: 2.8rem;">Join the AgriTech Revolution!</h2>
+              <p style="font-size: 1.6rem; margin-bottom: 25px; line-height: 1.6;">
+                Be part of India's leading precision agriculture company that's transforming farming worldwide
+              </p>
+              <div class="highlight-stats">
+                <div class="stat-item">
+                  <span class="stat-number">8+</span>
+                  <div class="stat-label">Countries Served</div>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-number">27%</span>
+                  <div class="stat-label">Water Savings</div>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-number">40%</span>
+                  <div class="stat-label">Fertilizer Reduction</div>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-number">IIT</span>
+                  <div class="stat-label">Founded by Researchers</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-sm-7">
+            <div class="title">
+              <h2 class="h3">Join Our Mission</h2>
+            </div>
+            <div style="font-size: 1.5em;">
+              <div class="text">
+                <p align="justify">
+                  Welcome to SoilSens<sup>R</sup> - where innovation meets agriculture! Founded by passionate researchers from IIT Bombay, we're on a revolutionary journey in precision agriculture. Join our dynamic team of innovators, researchers, and technology enthusiasts as we transform farming through cutting-edge soil health monitoring solutions.
+                </p>
+
+                <p align="justify">
+                  At SoilSens<sup>R</sup>, you'll make a real impact on sustainable agriculture while working with state-of-the-art technology. From our award-winning NutriSensX<sup>TM</sup> Lab-on-the-Farm system to TerraPort<sup>TM</sup> portable solutions, you'll be part of creating technologies that empower farmers worldwide and contribute to the vision of "Per drop more crop."
+                </p>
+
+                <p align="justify">
+                  We believe in fostering innovation, embracing challenges, and creating solutions that matter. Our diverse team - from IIT researchers to field experts - is united by a common vision of revolutionizing agriculture through technology. If you're passionate about making a difference and want to be part of something meaningful, SoilSens<sup>R</sup> is the place for you!
+                </p>
+              </div>
+            </div>
+          </div><!-- .col-sm-7 -->
+
+          <div class="col-sm-5">
+            <div class="title">
+              <h2 class="h3">Why Choose SoilSens<sup>R</sup>?</h2>
+            </div>
+
+            <div class="iconbox iconbox-style1 iconbox-list">
+              <div class="iconbox-heading">
+                <div class="icon">
+                  <span>I</span>
+                </div>
+              </div><!-- .iconbox-heading -->
+              <div class="iconbox-content">
+                <div class="title">
+                  <h5>Innovation Leadership: Work on cutting-edge AgriTech that's changing agriculture globally.
+                  </h5>
+                </div>
+                <div class="text"></div>
+              </div><!-- .iconbox-content -->
+            </div><!-- .iconbox -->
+
+            <div class="iconbox iconbox-style1 iconbox-list">
+              <div class="iconbox-heading">
+                <div class="icon">
+                  <span>M</span>
+                </div>
+              </div><!-- .iconbox-heading -->
+              <div class="iconbox-content">
+                <div class="title">
+                  <h5>Meaningful Impact: Directly improve farmers' lives and contribute to sustainable agriculture.
+                  </h5>
+                </div>
+                <div class="text"></div>
+              </div><!-- .iconbox-content -->
+            </div><!-- .iconbox -->
+
+            <div class="iconbox iconbox-style1 iconbox-list">
+              <div class="iconbox-heading">
+                <div class="icon">
+                  <span>P</span>
+                </div>
+              </div><!-- .iconbox-heading -->
+              <div class="iconbox-content">
+                <div class="title">
+                  <h5>Professional Growth: Accelerate your career in India's fastest-growing AgriTech startup.
+                  </h5>
+                </div>
+                <div class="text"></div>
+              </div><!-- .iconbox-content -->
+            </div><!-- .iconbox -->
+
+            <div class="iconbox iconbox-style1 iconbox-list">
+              <div class="iconbox-heading">
+                <div class="icon">
+                  <span>A</span>
+                </div>
+              </div><!-- .iconbox-heading -->
+              <div class="iconbox-content">
+                <div class="title">
+                  <h5>Amazing Culture: Join passionate professionals from IIT and diverse backgrounds.
+                  </h5>
+                </div>
+                <div class="text"></div>
+              </div><!-- .iconbox-content -->
+            </div><!-- .iconbox -->
+
+            <div class="iconbox iconbox-style1 iconbox-list">
+              <div class="iconbox-heading">
+                <div class="icon">
+                  <span>C</span>
+                </div>
+              </div><!-- .iconbox-heading -->
+              <div class="iconbox-content">
+                <div class="title">
+                  <h5>Cutting-edge Tech: Pioneer "Made in India, Made for the World" agricultural solutions.
+                  </h5>
+                </div>
+                <div class="text"></div>
+              </div><!-- .iconbox-content -->
+            </div><!-- .iconbox -->
+
+            <div class="iconbox iconbox-style1 iconbox-list">
+              <div class="iconbox-heading">
+                <div class="icon">
+                  <span>T</span>
+                </div>
+              </div><!-- .iconbox-heading -->
+              <div class="iconbox-content">
+                <div class="title">
+                  <h5>Transformative Vision: Help transform agriculture globally through precision farming technology.
+                  </h5>
+                </div>
+                <div class="text"></div>
+              </div><!-- .iconbox-content -->
+            </div><!-- .iconbox -->
+          </div><!-- .col-sm-5 -->
+        </div><!-- .row -->
+
+        <hr class="devider-heavy">
+
+        <div class="row">
+          <div class="col-md-12">
+            <div class="title">
+              <h2 class="h3">Current Opportunities</h2>
+            </div>
+            
+            <div class="openings-card">
+              <div style="font-size: 4rem; color: #4e9a95; margin-bottom: 20px;">
+                <i class="fa fa-users"></i>
+              </div>
+              <h3 style="color: #4e9a95; margin-bottom: 20px; font-size: 1.8rem;">We're Always Growing Our Team!</h3>
+              <div style="font-size: 1.5em; color: #666; line-height: 1.6; margin-bottom: 25px;">
+                While we don't have specific openings posted right now, we're constantly seeking talented individuals who share our passion for agricultural innovation.
+                <br><br>
+                <strong style="color: #4e9a95;">We're looking for:</strong>
+                <br>
+                Agricultural Researchers & Scientists<br>
+                Software Engineers & IoT Specialists<br>
+                Data Scientists & ML Engineers<br>
+                Field Application Engineers<br>
+                Sales & Business Development Professionals<br>
+                Marketing & Communications Experts
+              </div>
+              
+              <p style="font-size: 1.5em; color: #333; margin-bottom: 25px;">
+                Ready to join the AgriTech revolution? We'd love to hear from you!
+              </p>
+
+              <a href="mailto:rajul@soilsens.com?subject=Career Opportunity - [Your Role]&body=Dear SoilSens Team,%0D%0A%0D%0AI am interested in exploring career opportunities with SoilSens. Please find my resume attached.%0D%0A%0D%0ABest regards," 
+                 class="email-cta">
+                <i class="fa fa-envelope"></i> Send Your Resume to rajul@soilsens.com
+              </a>
+
+              <div style="margin-top: 25px; font-size: 1.3em; color: #888;">
+                Pro Tip: Include your area of expertise and passion for AgriTech in your subject line!
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row" style="margin-top: 40px;">
+          <div class="col-md-12">
+            <div class="title">
+              <h2 class="h3">Get Connected</h2>
+            </div>
+            <div style="background: #f8f9fa; padding: 40px 30px; border-radius: 15px;">
+              <div class="contact-grid">
+                <div class="contact-item">
+                  <div class="contact-icon">
+                    <i class="fa fa-envelope"></i>
+                  </div>
+                  <h5 style="color: #4e9a95; margin-bottom: 15px; font-size: 1.5em;">Email Us</h5>
+                  <p style="font-size: 1.5em;">
+                    <a href="mailto:rajul@soilsens.com" style="color: #4e9a95; text-decoration: none; font-weight: bold;">
+                      rajul@soilsens.com
+                    </a>
+                  </p>
+                  <p style="font-size: 1.3em; color: #666;">Send your resume and let's start the conversation!</p>
+                </div>
+
+                <div class="contact-item">
+                  <div class="contact-icon">
+                    <i class="fa fa-phone"></i>
+                  </div>
+                  <h5 style="color: #4e9a95; margin-bottom: 15px; font-size: 1.5em;">Call Us</h5>
+                  <p style="font-size: 1.5em; font-weight: bold;">+91 7045997267</p>
+                  <p style="font-size: 1.3em; color: #666;">Speak directly with our team about opportunities</p>
+                </div>
+
+                <div class="contact-item">
+                  <div class="contact-icon">
+                    <i class="fa fa-map-marker"></i>
+                  </div>
+                  <h5 style="color: #4e9a95; margin-bottom: 15px; font-size: 1.5em;">Visit Us</h5>
+                  <p style="font-size: 1.3em; line-height: 1.4;">
+                    109, Crescent, Forest Trails,<br>
+                    Paud Road, Bhugaon,<br>
+                    Pune 412115, Maharashtra
+                  </p>
+                  <p style="font-size: 1.3em; color: #666;">Located in the innovation hub of Pune</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div><!-- #content -->
+  </div><!-- .container -->
+</div><!-- #page-content -->

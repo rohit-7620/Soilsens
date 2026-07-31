@@ -1,0 +1,23 @@
+#main-menu > li > a {
+  color: #2d343e !important;
+  text-transform: uppercase;
+  font-weight: 700;
+  border-left: 1px solid #e5e5e5;
+  padding: 0 10px;
+  -webkit-box-sizing: content-box;
+  -moz-box-sizing: content-box;
+  box-sizing: content-box;
+  line-height: 25px;
+}
+
+#main-menu > li > a:hover {
+  color: #2d343e !important;
+  text-transform: uppercase;
+  font-weight: 700;
+  border-left: 1px solid #e5e5e5;
+  padding: 0 10px;
+  -webkit-box-sizing: content-box;
+  -moz-box-sizing: content-box;
+  box-sizing: content-box;
+  line-height: 25px;
+}
